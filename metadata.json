@@ -1,0 +1,6 @@
+{
+  "name": "Zoracom Visitor Management System",
+  "description": "A secure, production-quality frontend visitor check-in kiosk and reception dashboard prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

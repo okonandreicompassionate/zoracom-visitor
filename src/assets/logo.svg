@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" fill="none">
+  <path d="M10 8L20 18L10 28M26 28L16 18L26 8" stroke="#4F6EF7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="26" fill="#F0F2FF" font-family="system-ui, sans-serif" font-weight="800" font-size="20" letter-spacing="0.5">ZORACOM</text>
+  <circle cx="158" cy="14" r="3" fill="#22C55E"/>
+</svg>
